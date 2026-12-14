@@ -6,7 +6,6 @@ A portfolio of my academic projects in data analytics and machine learning. I'm 
 
 | Project | What I did |
 | --- | --- |
-| **Expedia Booking Conversion Analysis** | Used Spark SQL to join and analyse booking data, identify conversion patterns and summarise the findings in a written report. |
 | [**NASA Turbofan Remaining Useful Life Prediction**](https://github.com/LadityaL/NASA_Turbofan_RUL) | Compared LSTM and XGBoost models on 100 official test engines. The mean test RMSE across three LSTM runs was 13.11% lower than the XGBoost baseline. |
 | [**CIFAR-10 Image Classification**](https://github.com/LadityaL/CIFAR10-CNN-vs-ViT) | Compared ResNet-18 and a compact Vision Transformer. They achieved 89.35% and 66.17% test accuracy, respectively, in this experiment. |
 
